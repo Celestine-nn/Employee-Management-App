@@ -1,0 +1,104 @@
+body.decoration{
+  font-family:tahoma sans-serif;
+  background-image:url('/images/trial.jpg');
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  height:100vh;
+}
+.fan{
+  background-color:rgb(130, 139, 238);
+  color:white;
+  display:flex;
+  padding:10px;
+  box-shadow:0 2px 5px black;
+}
+.links{
+  list-style:none;
+  display:flex;
+}
+.links li{
+  margin-left:20px;
+}
+.links a{
+  color:orange;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+.links a:hover,.links a.active{
+  color:white;
+}
+.content{
+  max-width:900px;
+  margin:40px auto;
+  padding:20px;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 4px 15px 0,0,0,0,0.05;
+}
+body{
+  background-color:white;
+}
+.vaseline{
+  max-width:70%;
+  margin:auto;
+  padding:10px;
+  border:1px solid black;
+  border-radius:5px;
+}
+label{
+  display:block;
+  margin-bottom:5px;
+  font-weight:bold;
+}
+input::placeholder{
+  font-style:italic;
+  color:gray;
+}
+.new{
+  font-family:sans-serif;
+  font-size:20px;
+  color:rgb(0, 128, 111);
+}
+legend{
+  color:rgb(4, 0, 255);
+}
+table{
+  border:2px;
+  border-collapse:collapse;
+  width:50%;
+  margin:20px auto;
+  font-family:sans-serif, tahoma;
+  background-color:white;
+  box-shadow:0 4px 8px rgba(0,0,0,0,0.05);
+}
+th{
+  background-color:white;
+  color:black;
+  text:uppercase;
+  font-size:13px;
+  border-bottom:2px solid black;
+}
+th,td{
+  border-bottom:1px solid black;
+  padding:10px;
+  text-align:left;
+}
+.action{
+  display:flex;
+  gap:5px;
+}
+.btn-detail{
+  background-color:orange;
+  color:white;
+}
+.btn-edit{
+  background-color:lightblue;
+  color:white;
+}
+.btn-delete{
+  background-color:red;
+  color:white;
+}
+

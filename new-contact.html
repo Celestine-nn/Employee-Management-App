@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Mangaement System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color:purple">Employee Details</h1>
+    <p>Please fill the form below so that you data maybe updated in the system</p>
+    <h2 class="new">Add Your Details</h2>
+    <form class="vaseline">
+        <fieldset>
+            <legend>Employee Information</legend>
+            <label="fname">Full Name</label><br>
+            <input type="text" id="fname" placeholder="full name"><br>
+            <label="Email">Email Address</label><br>
+            <input type="Email Address" id="email" placeholder="email address"><br>
+            <label="gender">Gender</label><br>
+            <input type="radio" name="choice">Male<br>
+            <input type="radio" name="choice">Female<br>
+            <label="Phone_no">Phone Number</label><br>
+            <input type="tel_no" id="phoneNo" placeholder="phone number"><br>
+            <label="ID">ID Number</label><br>
+            <input type="text" id="idNo" placeholder="id number"><br>
+            <label="address">Address</label><br>
+            <input type="address" id="address" placeholder="address"><br> 
+            <label="dob">Date of Birth</label><br>
+            <input type="date" id="dob" placeholder="date of birth"><br>
+            <label="department">Department</label><br>
+            <select id="option" name="Department" placeholder="choose your department">
+                <option value="">select</option>
+                <option value="1">Music</option>
+                <option value="2">Science</option>
+                <option value="3">Sports</option>
+                <option value="4">Theatre</option>
+                <option value="5">Sociology</option>
+                </select><br>
+            <label="position">Position</label><br>
+            <input type="text" id="position" placeholder="position"><br>
+            <button onclick="myFunction()">Submit</button>
+            <script>
+                    function myFunction(){
+                        let text;
+                       if (confirm("Confirm Submission") == true) {
+                          text = "You pressed OK!";
+                          }
+                           else {
+                            text = "You canceled!";
+                          }
+                        }
+                </script>
+        </fieldset>
+    </form>
+</body>
+</html>
